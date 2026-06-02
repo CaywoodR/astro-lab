@@ -1,0 +1,101 @@
+=== DATE ===
+Mon Jun  1 19:26:35 PDT 2026
+
+=== OS ===
+PRETTY_NAME="Ubuntu 24.04.4 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.4 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+
+=== CPU ===
+Architecture:                         x86_64
+CPU op-mode(s):                       32-bit, 64-bit
+Address sizes:                        42 bits physical, 48 bits virtual
+Byte Order:                           Little Endian
+CPU(s):                               24
+On-line CPU(s) list:                  0-23
+Vendor ID:                            GenuineIntel
+Model name:                           Intel(R) Core(TM) Ultra 9 275HX
+CPU family:                           6
+Model:                                198
+Thread(s) per core:                   1
+Core(s) per socket:                   24
+Socket(s):                            1
+Stepping:                             2
+BogoMIPS:                             6143.99
+Flags:                                fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid tsc_known_freq pni pclmulqdq vmx ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves avx_vnni vnmi umip waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize flush_l1d arch_capabilities
+Virtualization:                       VT-x
+Hypervisor vendor:                    Microsoft
+Virtualization type:                  full
+L1d cache:                            1.1 MiB (24 instances)
+L1i cache:                            1.5 MiB (24 instances)
+L2 cache:                             72 MiB (24 instances)
+L3 cache:                             36 MiB (1 instance)
+NUMA node(s):                         1
+NUMA node0 CPU(s):                    0-23
+Vulnerability Gather data sampling:   Not affected
+Vulnerability Itlb multihit:          Not affected
+Vulnerability L1tf:                   Not affected
+Vulnerability Mds:                    Not affected
+Vulnerability Meltdown:               Not affected
+Vulnerability Mmio stale data:        Not affected
+Vulnerability Reg file data sampling: Not affected
+Vulnerability Retbleed:               Mitigation; Enhanced IBRS
+Vulnerability Spec rstack overflow:   Not affected
+Vulnerability Spec store bypass:      Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:             Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:             Mitigation; Enhanced / Automatic IBRS; IBPB conditional; RSB filling; PBRSB-eIBRS SW sequence; BHI Not affected
+Vulnerability Srbds:                  Not affected
+Vulnerability Tsx async abort:        Not affected
+
+=== MEMORY ===
+               total        used        free      shared  buff/cache   available
+Mem:            31Gi       920Mi        29Gi       7.8Mi       1.1Gi        30Gi
+Swap:          8.0Gi          0B       8.0Gi
+
+=== STORAGE ===
+Filesystem      Size  Used Avail Use% Mounted on
+none             16G     0   16G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none             16G  4.0K   16G   1% /mnt/wsl
+drivers         1.9T  164G  1.8T   9% /usr/lib/wsl/drivers
+/dev/sdd       1007G   16G  941G   2% /
+none             16G  2.7M   16G   1% /mnt/wslg
+none             16G     0   16G   0% /usr/lib/wsl/lib
+rootfs           16G  2.7M   16G   1% /init
+none             16G  896K   16G   1% /run
+none             16G     0   16G   0% /run/lock
+none             16G     0   16G   0% /run/shm
+none             16G  1.2M   16G   1% /mnt/wslg/versions.txt
+none             16G  1.2M   16G   1% /mnt/wslg/doc
+C:\             1.9T  164G  1.8T   9% /mnt/c
+snapfuse         56M   56M     0 100% /snap/core18/2999
+snapfuse         50M   50M     0 100% /snap/snapd/26865
+snapfuse        216M  216M     0 100% /snap/julia/165
+snapfuse         49M   49M     0 100% /snap/snapd/26382
+tmpfs           3.2G   20K  3.2G   1% /run/user/1000
+
+=== MPI ===
+mpirun (Open MPI) 4.1.6
+
+Report bugs to http://www.open-mpi.org/community/help/
+
+=== COMPILERS ===
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+GNU Fortran (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+

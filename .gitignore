@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+env/
+
+# Local machine configuration
+.local_paths.sh
+
+# Simulation output
+simulations/
+runs/
+results/*
+!**/results/README.md
+
+# Large numerical data
+*.h5
+*.hdf5
+*.checkpoint
+*.tar
+*.tar.gz
+
+# Generated files
+*.out
+*.err
+*.log
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store

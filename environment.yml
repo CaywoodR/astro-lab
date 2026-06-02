@@ -1,0 +1,25 @@
+name: astro-lab
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - matplotlib
+  - pandas
+  - astropy
+  - jupyterlab
+  - ipykernel
+  - h5py
+  - pyyaml
+  - tqdm
+  - emcee
+  - corner
+  - healpy
+  - gammapy
+  - pip
+  - pip:
+      - camb
+      - classy
+      - naima
+      - cobaya

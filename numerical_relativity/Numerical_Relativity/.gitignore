@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Local environments
+.venv/
+env/
+.local_paths.sh
+
+# Einstein Toolkit or other external source trees
+Cactus/
+nrpytutorial/
+external/
+
+# Build products
+build/
+exe/
+configs/
+
+# Simulation output
+runs/
+simulations/
+results/*
+!results/README.md
+
+# Large numerical data
+*.h5
+*.hdf5
+*.checkpoint
+*.tar
+*.tar.gz
+
+# Generated figures
+figures/generated/*
+
+# Logs and temporary files
+*.log
+*.out
+*.err
+*.tmp
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store

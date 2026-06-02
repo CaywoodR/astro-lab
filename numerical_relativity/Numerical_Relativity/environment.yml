@@ -1,0 +1,19 @@
+name: nr-lab
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - sympy
+  - matplotlib
+  - pandas
+  - h5py
+  - jupyterlab
+  - ipykernel
+  - pyyaml
+  - pip
+  - pip:
+      - kuibit==1.5.0
